@@ -1,0 +1,49 @@
+{
+  "metadata_version": 1,
+  "scoring": {
+    "minimum": 0,
+    "maximum": 100,
+    "description": "Relative graphics demand, based on documented hardware requirements and benchmark evidence. Higher means more demanding."
+  },
+  "games": [
+    {
+      "id": "cyberpunk2077",
+      "name": "Cyberpunk 2077",
+      "demand_score": 98,
+      "evidence": "High-end GPU requirements and demanding ray-tracing workloads",
+      "ray_tracing": true,
+      "dlss": true,
+      "benchmark": {
+        "available": true,
+        "type": "built_in",
+        "repeatable": true
+      }
+    },
+    {
+      "id": "alanwake2",
+      "name": "Alan Wake 2",
+      "demand_score": 100,
+      "evidence": "Very demanding modern rendering and ray-tracing workloads",
+      "ray_tracing": true,
+      "dlss": true,
+      "benchmark": {
+        "available": true,
+        "type": "fixed_scene",
+        "repeatable": true
+      }
+    },
+    {
+      "id": "reddeadredemption2",
+      "name": "Red Dead Redemption 2",
+      "demand_score": 88,
+      "evidence": "Demanding open-world rendering workload",
+      "ray_tracing": false,
+      "dlss": false,
+      "benchmark": {
+        "available": true,
+        "type": "built_in",
+        "repeatable": true
+      }
+    }
+  ]
+}

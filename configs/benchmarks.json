@@ -1,0 +1,203 @@
+{
+  "version": "0.1.0",
+  "benchmarks": [
+    {
+      "id": "cpu-cpp",
+      "name": "C++ Integer Workload",
+      "category": "CPU",
+      "language": "C++",
+      "dir": "benchmarks/CPU/cpp",
+      "build": ["g++", "-O2", "-std=c++17", "-o", "main.bench{exe}", "main.cpp"],
+      "run": ["./main.bench{exe}"]
+    },
+    {
+      "id": "cpu-csharp",
+      "name": "C# Integer Workload",
+      "category": "CPU",
+      "language": "C#",
+      "dir": "benchmarks/CPU/csharp",
+      "run": ["dotnet", "run", "-c", "Release"]
+    },
+    {
+      "id": "cpu-dart",
+      "name": "Dart Integer Workload",
+      "category": "CPU",
+      "language": "Dart",
+      "dir": "benchmarks/CPU/dart",
+      "run": ["dart", "run", "main.dart"]
+    },
+    {
+      "id": "cpu-go",
+      "name": "Go Integer Workload",
+      "category": "CPU",
+      "language": "Go",
+      "dir": "benchmarks/CPU/go",
+      "run": ["go", "run", "main.go"]
+    },
+    {
+      "id": "cpu-java",
+      "name": "Java Integer Workload",
+      "category": "CPU",
+      "language": "Java",
+      "dir": "benchmarks/CPU/Java",
+      "run": ["java", "Main.java"]
+    },
+    {
+      "id": "cpu-kotlin",
+      "name": "Kotlin Integer Workload",
+      "category": "CPU",
+      "language": "Kotlin",
+      "dir": "benchmarks/CPU/Kotlin",
+      "build": ["kotlinc", "Main.kt", "-include-runtime", "-d", "main.bench.jar"],
+      "run": ["java", "-jar", "main.bench.jar"]
+    },
+    {
+      "id": "cpu-ruby",
+      "name": "Ruby Integer Workload",
+      "category": "CPU",
+      "language": "Ruby",
+      "dir": "benchmarks/CPU/Ruby",
+      "run": ["ruby", "main.rb"]
+    },
+    {
+      "id": "cpu-swift",
+      "name": "Swift Integer Workload",
+      "category": "CPU",
+      "language": "Swift",
+      "dir": "benchmarks/CPU/Swift",
+      "build": ["swiftc", "-O", "main.swift", "-o", "main.bench{exe}"],
+      "run": ["./main.bench{exe}"]
+    },
+    {
+      "id": "throughput-fsharp",
+      "name": "F# Input Processing Workload",
+      "category": "Throughput",
+      "language": "F#",
+      "dir": "benchmarks/CPU/fsharp",
+      "run": ["dotnet", "run", "-c", "Release"]
+    },
+    {
+      "id": "throughput-zig",
+      "name": "Zig Memory Processing",
+      "category": "Throughput",
+      "language": "Zig",
+      "dir": "benchmarks/CPU/zig",
+      "run": ["zig", "run", "-O", "ReleaseFast", "main.zig"]
+    },
+    {
+      "id": "ram-allocation",
+      "name": "RAM Allocation Speed",
+      "category": "RAM",
+      "language": "Crystal",
+      "dir": "benchmarks/RAM",
+      "run": ["crystal", "run", "--release", "allocation.cr"]
+    },
+    {
+      "id": "ram-capacity",
+      "name": "RAM Capacity Probe",
+      "category": "RAM",
+      "language": "Crystal",
+      "dir": "benchmarks/RAM",
+      "run": ["crystal", "run", "--release", "capacity.cr"],
+      "score_field": "allocated_gib",
+      "unit": "GiB"
+    },
+    {
+      "id": "ram-latency",
+      "name": "RAM Memory Latency",
+      "category": "RAM",
+      "language": "Crystal",
+      "dir": "benchmarks/RAM",
+      "run": ["crystal", "run", "--release", "latency.cr"],
+      "score_field": "latency_ns",
+      "unit": "ns",
+      "timeout_seconds": 600
+    },
+    {
+      "id": "ram-random-access",
+      "name": "RAM Random Access",
+      "category": "RAM",
+      "language": "Crystal",
+      "dir": "benchmarks/RAM",
+      "run": ["crystal", "run", "--release", "random_access.cr"],
+      "score_field": "operations_per_second",
+      "unit": "ops/sec"
+    },
+    {
+      "id": "ram-stability",
+      "name": "RAM Stability Check",
+      "category": "RAM",
+      "language": "Crystal",
+      "dir": "benchmarks/RAM",
+      "run": ["crystal", "run", "--release", "stability.cr"],
+      "score_field": "errors",
+      "unit": "errors"
+    },
+    {
+      "id": "ram-bandwidth-read",
+      "name": "RAM Bandwidth (Read)",
+      "category": "RAM",
+      "language": "D",
+      "dir": "benchmarks/RAM",
+      "build": ["ldc2", "-O3", "-release", "-of=bandwidth.bench{exe}", "bandwidth.d"],
+      "run": ["./bandwidth.bench{exe}"],
+      "score_field": "read_gbps",
+      "unit": "GB/s"
+    },
+    {
+      "id": "ram-bandwidth-write",
+      "name": "RAM Bandwidth (Write)",
+      "category": "RAM",
+      "language": "D",
+      "dir": "benchmarks/RAM",
+      "build": ["ldc2", "-O3", "-release", "-of=bandwidth.bench{exe}", "bandwidth.d"],
+      "run": ["./bandwidth.bench{exe}"],
+      "score_field": "write_gbps",
+      "unit": "GB/s"
+    },
+    {
+      "id": "ram-bandwidth-copy",
+      "name": "RAM Bandwidth (Copy)",
+      "category": "RAM",
+      "language": "D",
+      "dir": "benchmarks/RAM",
+      "build": ["ldc2", "-O3", "-release", "-of=bandwidth.bench{exe}", "bandwidth.d"],
+      "run": ["./bandwidth.bench{exe}"],
+      "score_field": "copy_gbps",
+      "unit": "GB/s"
+    },
+    {
+      "id": "ram-memory-copy",
+      "name": "RAM Memory Copy",
+      "category": "RAM",
+      "language": "D",
+      "dir": "benchmarks/RAM",
+      "build": ["ldc2", "-O3", "-release", "-of=memory_copy.bench{exe}", "memory_copy.d"],
+      "run": ["./memory_copy.bench{exe}"],
+      "score_field": "copy_gbps",
+      "unit": "GB/s"
+    },
+    {
+      "id": "ram-memory-fill",
+      "name": "RAM Memory Fill",
+      "category": "RAM",
+      "language": "D",
+      "dir": "benchmarks/RAM",
+      "build": ["ldc2", "-O3", "-release", "-of=memory_fill.bench{exe}", "memory_fill.d"],
+      "run": ["./memory_fill.bench{exe}"],
+      "score_field": "write_gbps",
+      "unit": "GB/s"
+    },
+    {
+      "id": "ram-numa",
+      "name": "RAM NUMA Write",
+      "category": "RAM",
+      "language": "D",
+      "dir": "benchmarks/RAM",
+      "build": ["ldc2", "-O3", "-release", "-of=numa.bench{exe}", "numa.d"],
+      "run": ["./numa.bench{exe}"],
+      "score_field": "write_gbps",
+      "unit": "GB/s"
+    }
+  ]
+}

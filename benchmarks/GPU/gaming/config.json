@@ -1,0 +1,40 @@
+{
+  "benchmark": "PCBench Gaming Performance",
+  "version": "1.0",
+  "resolution": "1920x1080",
+  "runs": 3,
+  "warmup_seconds": 30,
+  "test_seconds": 120,
+  "configurations": [
+    {
+      "name": "native_no_rt",
+      "ray_tracing": false,
+      "upscaling": "native"
+    },
+    {
+      "name": "native_rt",
+      "ray_tracing": true,
+      "upscaling": "native"
+    },
+    {
+      "name": "dlss_quality",
+      "ray_tracing": false,
+      "upscaling": "dlss_quality"
+    },
+    {
+      "name": "dlss_quality_rt",
+      "ray_tracing": true,
+      "upscaling": "dlss_quality"
+    },
+    {
+      "name": "dlss_balanced",
+      "ray_tracing": false,
+      "upscaling": "dlss_balanced"
+    },
+    {
+      "name": "dlss_performance",
+      "ray_tracing": false,
+      "upscaling": "dlss_performance"
+    }
+  ]
+}
