@@ -1,6 +1,6 @@
 # PCBench
 
-A culmination of all of my programming knowledge currently put into this. Enjoy.
+A culmination of all of my programming knowledge currently put into this. Enjoy.(Created on November 12, 2026)
 
 PCBench is a cross-platform PC hardware benchmarking suite designed to bring hardware detection, performance testing, system diagnostics, and benchmark reporting together in one application.
 
